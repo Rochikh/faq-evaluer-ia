@@ -1,7 +1,7 @@
 // Service Worker — FAQ Évaluer IA
 // Stratégie : cache-first pour les assets, network avec fallback pour le HTML
 
-const CACHE = 'faq-evaluer-ia-v4';
+const CACHE = 'faq-evaluer-ia-v5';
 const ASSETS = [
   './',
   './index.html',
